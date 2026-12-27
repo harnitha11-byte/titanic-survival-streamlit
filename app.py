@@ -44,4 +44,4 @@ if st.button("Predict"):
         st.error("The model file is missing. Please add model.joblib.")
 
     except Exception as e:
-        st.error("Unable to generate prediction. Please check the app files and try again.")
+    st.error(f"Error: {type(e).__name__}: {e}")
